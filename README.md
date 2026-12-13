@@ -1,6 +1,6 @@
-# Fast Lane · Claude Web Performance Skills
+# Fast Lane · Claude Web Performance Skills and Agents
 
-Make sites fast with Claude web performance skills for Core Web Vitals, images, caching and page speed fixes.
+Make sites fast with Claude web performance skills and agents for Core Web Vitals, images, caching and page speed fixes.
 
 Work in progress. Not ready to install yet.
 

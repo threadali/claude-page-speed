@@ -1,6 +1,6 @@
 {
   "name": "fast-lane-performance",
-  "description": "Make sites fast with Claude web performance skills for Core Web Vitals, images, caching and page speed fixes.",
+  "description": "Make sites fast with Claude web performance skills and agents for Core Web Vitals, images, caching and page speed fixes.",
   "version": "0.1.0",
   "author": {
     "name": "Ali Sheikh",
