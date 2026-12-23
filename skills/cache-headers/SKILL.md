@@ -60,26 +60,30 @@ WARN  script none                                  /s.js
 | `private`, `public` | Whether a shared cache may keep it |
 
 ## Set the headers
+These examples expect the build tool to put its hashed files in `/assets/`. Change the folder to match yours.
+
 Nginx.
 ```nginx
-location ~* \.(?:js|css|woff2|avif|webp|png|jpe?g|svg|gif|ico)$ {
+location /assets/ {
     add_header Cache-Control "public, max-age=31536000, immutable";
 }
 location / {
     add_header Cache-Control "no-cache";
 }
 ```
-Apache.
+Apache, in the server or virtual host config.
 ```apache
 <IfModule mod_headers.c>
-  <FilesMatch "\.(js|css|woff2|avif|webp|png|jpe?g|svg|gif|ico)$">
+  <Location "/assets/">
     Header set Cache-Control "public, max-age=31536000, immutable"
-  </FilesMatch>
+  </Location>
   <FilesMatch "\.html$">
     Header set Cache-Control "no-cache"
   </FilesMatch>
 </IfModule>
 ```
+With only `.htaccess` access, put the year long `Header set` line in a `.htaccess` file inside the assets folder.
+
 A headers file on a static host.
 ```
 /assets/*
