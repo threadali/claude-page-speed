@@ -191,6 +191,8 @@ The same page after the fixes from `render-blocking-resources`, `fix-lcp`, `imag
 
 Page weight went from 589 KB to 7.5 KB, and the blocking scripts from seven to none. The demo images are computer made, so they shrink more than real photos will. Every change, both pages and the full output are in [docs/examples/slow-page-before-and-after.md](docs/examples/slow-page-before-and-after.md). Run the script on a live address and it also checks the server response, compression and cache headers.
 
+For an answer from a skill itself, see [docs/examples/fix-lcp-run.md](docs/examples/fix-lcp-run.md). One request in plain words about a hero image set as a CSS background, and the unedited reply with the cause, the markup to paste and the questions still open.
+
 ## How it behaves
 
 Every skill restates your brief, measures before it changes anything and says for each number whether it comes from real visitors or a lab test. Real visitor data decides pass or fail. It makes one change at a time and measures after each. Deploying, purging a cache, changing server settings and removing a tag, a plugin or an app all wait for your yes. It never promises a ranking gain, and it marks anything it could not check as not checked.
