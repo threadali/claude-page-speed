@@ -1,0 +1,12 @@
+body { margin: 0; font-family: "Inter", Arial, sans-serif; color: #2b1d14; background: #fbf7f2; }
+.top { display: flex; justify-content: space-between; padding: 16px 24px; background: #2b1d14; color: #fbf7f2; }
+.top a { color: #fbf7f2; margin-left: 16px; }
+.hero { text-align: center; padding-bottom: 32px; }
+.hero img { width: 100%; }
+.hero h1 { font-size: 2.2rem; margin: 24px 16px 8px; }
+.button { display: inline-block; padding: 12px 24px; background: #c4783a; color: #fff; border-radius: 6px; text-decoration: none; font-weight: 600; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; padding: 24px; }
+.grid img { width: 100%; border-radius: 8px; }
+section h2 { margin: 16px 24px; }
+iframe { display: block; margin: 0 24px 24px; max-width: calc(100% - 48px); border: 0; }
+footer { padding: 24px; text-align: center; background: #efe6da; }

@@ -1,0 +1,5 @@
+/* Styles for a slider that this page stopped using a year ago. Still loaded on every view. */
+.slider { position: relative; overflow: hidden; }
+.slider .slide { float: left; width: 100%; transition: left 0.5s ease; }
+.slider .dots { text-align: center; }
+.slider .dots button { width: 10px; height: 10px; border-radius: 50%; border: 0; margin: 4px; }

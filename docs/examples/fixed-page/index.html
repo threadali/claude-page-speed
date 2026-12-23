@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo Coffee Roasters (fixed version)</title>
+<!-- The same made up page after the fixes the page check asked for. -->
+<link rel="preload" as="image" href="hero-800.webp" imagesrcset="hero-800.webp 800w, hero-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DEMO000000"></script>
+</head>
+<body>
+<header class="top"><strong>Demo Coffee Roasters</strong><nav><a href="#shop">Shop</a> <a href="#story">Our story</a> <a href="#visit">Visit</a></nav></header>
+<main>
+<section class="hero">
+<img src="hero-800.webp" srcset="hero-800.webp 800w, hero-1600.webp 1600w" sizes="100vw" width="1600" height="900" alt="Fresh roasted coffee beans" fetchpriority="high">
+<h1>Small batch coffee, roasted this week</h1>
+<p>Order before noon and we roast and ship the same day.</p>
+<a class="button" href="#shop">Shop the roasts</a>
+</section>
+<section id="shop" class="grid">
+<article><img src="beans-400.webp" width="400" height="300" alt="House blend" loading="lazy" decoding="async"><h2>House blend</h2><p>Chocolate, hazelnut, a soft finish.</p></article>
+<article><img src="beans-400.webp" width="400" height="300" alt="Ethiopia light roast" loading="lazy" decoding="async"><h2>Ethiopia light roast</h2><p>Bright, floral, a little citrus.</p></article>
+<article><img src="beans-400.webp" width="400" height="300" alt="Decaf" loading="lazy" decoding="async"><h2>Decaf</h2><p>All the taste and a full night of sleep.</p></article>
+<article><img src="beans-400.webp" width="400" height="300" alt="Espresso roast" loading="lazy" decoding="async"><h2>Espresso roast</h2><p>Dark, sweet and heavy.</p></article>
+</section>
+<section id="story"><h2>See how we roast</h2>
+<button class="facade" type="button" data-embed="https://www.youtube-nocookie.com/embed/VIDEO_ID?autoplay=1" aria-label="Play the video How we roast">
+<img src="hero-800.webp" width="800" height="450" alt="" loading="lazy" decoding="async"><span class="play">Play</span>
+</button>
+</section>
+<section id="visit"><h2>Visit the roastery</h2>
+<p>12 Harbour Street, open every day from 8 to 5. <a href="https://www.google.com/maps/search/?api=1&query=Demo+Coffee+Roasters">Open the map</a></p>
+</section>
+</main>
+<footer><p>Demo page for the Fast Lane skills. Nothing here is for sale.</p></footer>
+</body>
+</html>
