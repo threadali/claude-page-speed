@@ -78,11 +78,11 @@ For a plain iframe, `loading="lazy"` does the same with no script.
 ```
 Make the files small before you publish them.
 ```
-ffmpeg -i in.mov -vf "scale=-2:720" -c:v libx264 -crf 26 -preset slow -an -movflags +faststart clip.mp4
-ffmpeg -i in.mov -vf "scale=-2:720" -c:v libvpx-vp9 -crf 34 -b:v 0 -an clip.webm
+ffmpeg -i in.mov -vf "scale=-2:720" -c:v libx264 -crf 26 -preset slow -c:a aac -b:a 128k -movflags +faststart clip.mp4
+ffmpeg -i in.mov -vf "scale=-2:720" -c:v libvpx-vp9 -crf 34 -b:v 0 -c:a libopus -b:a 96k clip.webm
 ffmpeg -i anim.gif -movflags +faststart -pix_fmt yuv420p -vf "scale=trunc(iw/2)*2:trunc(ih/2)*2" anim.mp4
 ```
-A looping background clip uses `autoplay muted loop playsinline`, has no sound track and stays under about 2 MB. Leave it out when the visitor asked for reduced motion or data saving.
+A looping background clip uses `autoplay muted loop playsinline`, has no sound track and stays under about 2 MB. For that clip only, put `-an` in place of the two audio settings to remove the sound. Leave the clip out when the visitor asked for reduced motion or data saving.
 
 ## Rules that matter
 - The placeholder has the exact size of the embed. Otherwise the page jumps on load.
