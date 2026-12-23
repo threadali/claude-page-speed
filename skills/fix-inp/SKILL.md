@@ -68,7 +68,7 @@ button.addEventListener('click', async () => {
 | Heavy work that touches no DOM | Move it to a web worker |
 
 ## Example of the reasoning
-A shop had an INP of 380 ms on phones. Monitoring showed the slow element was the size selector on product pages, and the slow part was input delay of 260 ms during load. The handler itself took 30 ms. The main thread was busy with a chat widget and two heatmap scripts that started at page load. Loading those three on first scroll brought input delay under 60 ms. No application code changed.
+The numbers are made up to show the method. A shop had an INP of 380 ms on phones. Monitoring showed the slow element was the size selector on product pages, and the slow part was input delay of 260 ms during load. The handler itself took 30 ms. The main thread was busy with a chat widget and two heatmap scripts that started at page load. Loading those three on first scroll brought input delay under 60 ms. No application code changed.
 
 ## Rules that matter
 - Fix the interaction people really use, taken from real data. Not the one that looks slow in theory.

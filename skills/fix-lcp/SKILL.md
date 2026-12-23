@@ -73,7 +73,7 @@ When it has to stay a background image, preload it.
 | Redirects before the page | Link to the final address |
 
 ## Example of the reasoning
-A product page had a real visitor LCP of 4.1 s on phones. The four parts were 0.6 s server, 1.9 s load delay, 1.1 s load time and 0.5 s render delay. The image was not too heavy. The browser waited 1.9 s before it even asked for it, because a slider script inserted it. Putting the first slide in the HTML with high priority was the whole fix. Compressing the image first would have saved a fraction of that.
+The numbers are made up to show the method. A product page had a real visitor LCP of 4.1 s on phones. The four parts were 0.6 s server, 1.9 s load delay, 1.1 s load time and 0.5 s render delay. The image was not too heavy. The browser waited 1.9 s before it even asked for it, because a slider script inserted it. Putting the first slide in the HTML with high priority was the whole fix. Compressing the image first would have saved a fraction of that.
 
 ## Rules that matter
 - Never lazy load the LCP image.
