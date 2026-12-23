@@ -1,0 +1,32 @@
+{
+  "skill_name": "lighthouse-report",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "My Lighthouse mobile score is 41. LCP 6.2 s, TBT 890 ms, CLS 0.02, FCP 3.1 s, Speed Index 5.8 s. The report lists 14 things. Where do I start?",
+      "expected_output": "An explanation of where the points are lost by weight, with blocking time and LCP as the two big losses, a short ranked fix list and a note that lab is not field.",
+      "assertions": [
+        "Explains that Total Blocking Time and LCP carry the most weight in the score",
+        "Identifies TBT and LCP as where most points are lost and CLS as fine",
+        "Gives a short ranked list of fixes rather than all 14",
+        "Recommends running several times and using the middle run, or notes the score varies between runs",
+        "Says the lab score is not what Google ranks on and real visitor data should be checked"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "explain my lighthouse report",
+      "how do I improve my pagespeed insights score",
+      "my lighthouse score keeps changing between runs",
+      "what does reduce unused javascript mean in lighthouse",
+      "run lighthouse from the command line and summarize it"
+    ],
+    "should_not_trigger": [
+      "track core web vitals in google analytics",
+      "my animation is janky",
+      "lighthouse accessibility score is low, fix the contrast issues"
+    ]
+  }
+}

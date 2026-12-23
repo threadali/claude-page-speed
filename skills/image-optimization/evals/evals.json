@@ -1,0 +1,33 @@
+{
+  "skill_name": "image-optimization",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our product listing page loads 40 JPEG photos at 2000x2000 px, about 600 KB each, shown at 300 px wide in a four column grid. How should we serve them?",
+      "expected_output": "A plan to resize to the displayed size with srcset and sizes, convert to AVIF or WebP, lazy load below the fold, keep width and height and use the audit script.",
+      "assertions": [
+        "Recommends resizing to roughly the displayed width (with a 2x allowance) rather than 2000 px",
+        "Recommends AVIF or WebP",
+        "Uses srcset and a sizes value that reflects the four column grid, not 100vw",
+        "Lazy loads images below the first screen and not the main image",
+        "Keeps width and height attributes",
+        "Mentions the image_audit.py script or an audit of the files"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "optimize the images on my site",
+      "convert my images to webp or avif",
+      "pagespeed says properly size images",
+      "add lazy loading and srcset to my images",
+      "compress these product photos without losing quality"
+    ],
+    "should_not_trigger": [
+      "generate a hero image for my blog post",
+      "my youtube embed is slow",
+      "write alt text for these images for seo"
+    ]
+  }
+}

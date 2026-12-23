@@ -1,0 +1,32 @@
+{
+  "skill_name": "video-and-embeds",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our home page has a YouTube video above the fold and a Google Map near the footer. PageSpeed says 'lazy load third-party resources with facades'. How?",
+      "expected_output": "A click to load facade for the video with a real button and a self hosted poster of the same size, and a lazy or click to load map, with no layout shift.",
+      "assertions": [
+        "Replaces the YouTube iframe with a poster image and play button that loads the player on click",
+        "Makes the first click play, for example with autoplay in the embed address",
+        "Lazy loads the map or replaces it with a static image or link",
+        "Keeps the placeholder the same size as the embed to avoid layout shift",
+        "Makes the placeholder a real button or otherwise keyboard accessible"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "lazy load my youtube embed",
+      "the google map slows down my page",
+      "replace this gif with a video",
+      "pagespeed says lazy load third party resources with facades",
+      "my hero background video is too heavy"
+    ],
+    "should_not_trigger": [
+      "write a script for a youtube video",
+      "the chat widget and tag manager slow my site",
+      "edit this video into a 30 second reel"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "skill_name": "cache-headers",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "After every deploy some customers still see the old CSS, and Lighthouse says 'Serve static assets with an efficient cache policy' for 38 files. Our files are named style.css and app.js with max-age=14400.",
+      "expected_output": "An explanation that fixed names with a cache cause stale files, with the fix of hashed file names plus a year long immutable cache, no-cache for pages and use of the check script.",
+      "assertions": [
+        "Explains that unversioned file names with a max-age cause old files to be shown after a deploy",
+        "Recommends content hashed or versioned file names",
+        "Recommends a long max-age with immutable for versioned files",
+        "Recommends that HTML pages revalidate (no-cache or short max-age)",
+        "Warns against a year long cache on names that never change",
+        "Mentions the cache_check.py script or a way to verify the headers"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "set up browser caching for my site",
+      "what cache-control header should I use for static assets",
+      "pagespeed says use efficient cache lifetimes",
+      "users see old css after a deploy",
+      "explain immutable and stale-while-revalidate"
+    ],
+    "should_not_trigger": [
+      "set up cloudflare in front of my site",
+      "cache database queries in redis",
+      "clear my browser cache"
+    ]
+  }
+}

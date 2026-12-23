@@ -1,0 +1,33 @@
+{
+  "skill_name": "server-response-time",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "PageSpeed Insights says 'Reduce initial server response time: root document took 2.1 s'. It is a Laravel app on a single VPS in Frankfurt, most customers are in the US. No CDN yet.",
+      "expected_output": "A plan that measures the parts with curl, separates connection time from server think time, then recommends page caching, a CDN, query fixes and moving slow work out of the request.",
+      "assertions": [
+        "Measures or tells the user to measure the parts of the response time (DNS, connect, TLS, first byte), for example with curl",
+        "Separates network distance from server think time",
+        "Recommends caching whole pages for anonymous visitors",
+        "Recommends a CDN or moving closer to US visitors",
+        "Mentions database queries, such as repeated queries or missing indexes",
+        "Warns not to cache personal pages publicly"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "reduce my ttfb",
+      "server response time is too slow",
+      "time to first byte is 2 seconds",
+      "pagespeed says reduce initial server response time",
+      "my backend takes too long before the page starts loading"
+    ],
+    "should_not_trigger": [
+      "set cache-control headers for static assets",
+      "my images are too large",
+      "the api returns the wrong data"
+    ]
+  }
+}

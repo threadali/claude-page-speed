@@ -1,0 +1,32 @@
+{
+  "skill_name": "fix-inp",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "INP on our category pages is 420 ms on mobile. When people tap a filter checkbox the page freezes for a moment. It is a React app with about 300 products in the list.",
+      "expected_output": "A method that finds the slow interaction, splits it into three parts and applies fixes such as showing feedback first then yielding, transitions, windowing the list and checking third party tasks.",
+      "assertions": [
+        "Splits the interaction into input delay, processing and presentation delay, or says to measure which part is slow",
+        "Recommends showing visual feedback first and deferring or yielding the heavy work",
+        "Addresses the large list, such as rendering only visible rows or reducing what re-renders",
+        "Says to measure with CPU throttling or real visitor data",
+        "Gives a way to verify the same interaction before and after"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "fix my inp",
+      "interaction to next paint is over 200 ms",
+      "the page freezes when I click a button",
+      "reduce total blocking time and main thread work",
+      "taps feel laggy on mobile"
+    ],
+    "should_not_trigger": [
+      "my scroll animation stutters",
+      "largest contentful paint is slow",
+      "reduce my bundle size with code splitting"
+    ]
+  }
+}

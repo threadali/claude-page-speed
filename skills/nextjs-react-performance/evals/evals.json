@@ -1,0 +1,32 @@
+{
+  "skill_name": "nextjs-react-performance",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our Next.js App Router dashboard has 480 KB of first load JS, the page fetches user, projects and notifications one after another in a client component with useEffect, and typing in the search box lags.",
+      "expected_output": "A plan to measure the production build, move data fetching to server components in parallel, push client boundaries down, lazy load heavy parts and keep typing fast with transitions or deferred values.",
+      "assertions": [
+        "Says to measure the production build, not development mode",
+        "Moves data fetching to the server or runs the three requests in parallel",
+        "Reduces client JavaScript by moving the client boundary down or loading heavy parts on demand",
+        "Fixes the typing lag with a transition, deferred value, debouncing or local state",
+        "Gives a way to verify, such as build output per route or the Profiler"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "optimize my next.js app performance",
+      "my react app re-renders too much",
+      "hydration is slow in next.js",
+      "reduce first load js in next.js",
+      "how should I use next/image and next/font for speed"
+    ],
+    "should_not_trigger": [
+      "speed up my wordpress site",
+      "set up authentication in next.js",
+      "convert this component to typescript"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "skill_name": "page-speed-audit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our agency site example.com feels slow on phones. Most visitors come from Google on mobile. Can you audit the speed and tell me what to fix first? I can change the theme and server settings.",
+      "expected_output": "A plan that reads real visitor data first, runs a lab test and the page check script per template, names the slow phase and returns a ranked fix table with what was not checked.",
+      "assertions": [
+        "Checks real visitor (field) Core Web Vitals before or alongside lab data and says which is which",
+        "Tests one page per template rather than only the home page",
+        "Runs or tells the user to run the page_check.py script, or reports its output",
+        "Names which phase is slow (server, first paint, main content, responsiveness, stability or repeat view) or says what evidence is needed to name it",
+        "Returns fixes in ranked order with the metric each moves and the effort",
+        "Does not promise a ranking gain or a perfect score"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "audit the page speed of my website",
+      "why is my site so slow",
+      "run a website speed test on example.com and tell me what to fix",
+      "how do I speed up my website",
+      "do a web performance audit of our landing page"
+    ],
+    "should_not_trigger": [
+      "write a blog post about why site speed matters",
+      "set a cache-control header for my css files",
+      "run an seo audit of my site for keywords and backlinks"
+    ]
+  }
+}

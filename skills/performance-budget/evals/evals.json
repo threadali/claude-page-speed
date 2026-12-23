@@ -1,0 +1,32 @@
+{
+  "skill_name": "performance-budget",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We just got our React site to pass Core Web Vitals. How do we make sure it stays that way? We use GitHub Actions and deploy on every merge.",
+      "expected_output": "A budget for weight and lab timing set from today's numbers, a budget file in the repo, the budget script and Lighthouse CI in the pipeline, rules for raising it and a weekly live check.",
+      "assertions": [
+        "Sets budgets from the current numbers, for weight and for lab metrics",
+        "Adds a check to the GitHub Actions pipeline that fails the pull request on a breach",
+        "Mentions the budget_check.py script or Lighthouse CI with assertions",
+        "Says raising a budget must be a deliberate, recorded decision",
+        "Notes that tags added outside deploys need a scheduled check on the live site or real visitor monitoring"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "set a performance budget for my site",
+      "add lighthouse ci to github actions",
+      "prevent performance regressions",
+      "fail the build when the bundle gets too big",
+      "what speed targets should we agree with the client"
+    ],
+    "should_not_trigger": [
+      "my site got slower last week, why",
+      "set a marketing budget for q3",
+      "explain my lighthouse report"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "skill_name": "smooth-animations",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our mobile menu slides in by animating the left property from -300px to 0, and the accordion animates height. Both stutter on mid range Android phones.",
+      "expected_output": "An explanation that left and height trigger layout on every frame, with the fix of transform for the menu and a transform or grid row technique for the accordion, tested with CPU throttling.",
+      "assertions": [
+        "Explains that animating left and height causes layout on every frame",
+        "Changes the menu to animate transform (translate)",
+        "Gives a cheaper technique for the accordion, such as transform, grid rows or measuring once",
+        "Says to test with CPU throttling or on a real mid range phone",
+        "Mentions respecting reduced motion or using will-change sparingly"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "my animation is janky",
+      "scrolling stutters on mobile",
+      "should I animate with css or javascript for performance",
+      "when should I use will-change",
+      "the carousel drops frames on phones"
+    ],
+    "should_not_trigger": [
+      "the page freezes for a second when I click add to cart",
+      "design a nice hover animation for my buttons",
+      "content jumps when images load"
+    ]
+  }
+}

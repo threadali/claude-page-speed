@@ -1,0 +1,32 @@
+{
+  "skill_name": "web-font-loading",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We load four Google Fonts families with all weights through a stylesheet link in the head. Text is invisible for about two seconds on slow phones and then the layout shifts. What do we do?",
+      "expected_output": "A plan to cut families and weights, self host WOFF2 subsets, set font-display, preload one or two files with crossorigin and match the fallback metrics.",
+      "assertions": [
+        "Reduces the number of families and weights",
+        "Recommends self hosting WOFF2 files",
+        "Sets font-display to swap or optional",
+        "Preloads only the fonts used on the first screen, with crossorigin",
+        "Addresses the layout shift with a matched fallback font (size-adjust or similar) or font-display optional"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "optimize my web fonts",
+      "text is invisible while the font loads",
+      "self host google fonts",
+      "pagespeed flags font display",
+      "preload and subset my fonts"
+    ],
+    "should_not_trigger": [
+      "which font pairs well with inter",
+      "my images shift the layout",
+      "set up a type scale for my design system"
+    ]
+  }
+}

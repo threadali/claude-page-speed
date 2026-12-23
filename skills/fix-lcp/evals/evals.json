@@ -1,0 +1,33 @@
+{
+  "skill_name": "fix-lcp",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "LCP on our home page is 4.3 s on mobile. PageSpeed says the LCP element is the hero image, with TTFB 500 ms, load delay 2,100 ms, load time 900 ms and render delay 800 ms. The image is set as a CSS background on a div. How do I fix it?",
+      "expected_output": "A diagnosis that load delay is the largest part because a CSS background is found late, with the fix of a real img tag or a preload with high priority, then render delay.",
+      "assertions": [
+        "Identifies load delay as the largest part of the LCP time",
+        "Explains that a CSS background image is discovered late by the browser",
+        "Recommends a real img element or a preload link for the hero, with fetchpriority high",
+        "Says not to lazy load the LCP image",
+        "Does not make image compression the first fix",
+        "Says how to verify, such as rerunning the test and checking real visitor data later"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "fix my lcp",
+      "largest contentful paint is 4 seconds, how do I improve it",
+      "the hero image loads late on mobile",
+      "optimize lcp for my product page",
+      "search console says lcp issue longer than 2.5s"
+    ],
+    "should_not_trigger": [
+      "my page jumps when the fonts load",
+      "clicks feel laggy on my page",
+      "convert all my images to webp"
+    ]
+  }
+}

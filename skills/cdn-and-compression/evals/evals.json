@@ -1,0 +1,33 @@
+{
+  "skill_name": "cdn-and-compression",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our WordPress site is hosted in Sydney but 60% of visitors are in the UK. TTFB from London is 1.6 s. Text files are served with gzip. Should we use a CDN and how do we set it up?",
+      "expected_output": "A recommendation to put a CDN in front, cache static files and public pages at the edge with clean cache keys and a purge plan, switch on Brotli and HTTP/3, and verify with headers.",
+      "assertions": [
+        "Recommends a CDN to serve UK visitors from nearby",
+        "Recommends caching public HTML pages at the edge, not only static files",
+        "Excludes logged in, cart or other personal pages from the edge cache",
+        "Mentions keeping the cache key clean (tracking parameters, cookies) or a purge on publish",
+        "Mentions Brotli as an improvement over gzip, or HTTP/2 or HTTP/3",
+        "Gives a way to verify, such as reading cache status headers on a second request"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "set up a cdn for my website",
+      "enable brotli compression",
+      "cache html at the edge with cloudflare",
+      "my cache hit ratio is low",
+      "the site is slow for visitors in other countries"
+    ],
+    "should_not_trigger": [
+      "what cache-control should I set on hashed js files",
+      "speed up my slow sql query",
+      "set up dns records for email"
+    ]
+  }
+}

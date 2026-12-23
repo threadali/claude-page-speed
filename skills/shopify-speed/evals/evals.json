@@ -1,0 +1,33 @@
+{
+  "skill_name": "shopify-speed",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our Shopify store uses the Dawn theme with 22 apps installed. The home page has a five slide slideshow at the top and LCP is 4.8 s on mobile. We uninstalled six apps last year.",
+      "expected_output": "A plan to measure per page type, audit and price the apps, clean leftovers from uninstalled apps, replace the slideshow with one eager high priority hero, and work on a theme copy.",
+      "assertions": [
+        "Audits what the installed apps add to the page and measures their cost",
+        "Checks the theme for leftover code from the uninstalled apps",
+        "Replaces the slideshow with one static hero or makes the first slide load eagerly with high priority",
+        "Works on a duplicate of the theme before publishing",
+        "Requires the owner's approval before removing apps",
+        "Does not suggest changing Shopify's servers, CDN or checkout"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "speed up my shopify store",
+      "which shopify app is slowing my store",
+      "my shopify speed score is low",
+      "optimize my shopify theme for core web vitals",
+      "shopify product pages load slowly"
+    ],
+    "should_not_trigger": [
+      "speed up my wordpress site",
+      "write product descriptions for my shopify store",
+      "set up shopify shipping rates"
+    ]
+  }
+}

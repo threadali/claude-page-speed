@@ -1,0 +1,33 @@
+{
+  "skill_name": "speed-report",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I ran a speed audit for a client who runs an online furniture shop. Field data on mobile: LCP 3.9 s, INP 160 ms, CLS 0.04. The owner is not technical. Write the report I can send her.",
+      "expected_output": "A one page plain language report with the verdict first, a table in visitor terms, the business cost weighted by traffic, three fixes with effort and owner, what was not checked and how success is measured.",
+      "assertions": [
+        "Puts the verdict first and states that the site fails because the main content shows too slowly",
+        "Translates the metrics into plain language rather than leaving bare acronyms",
+        "Limits the recommendations to about three fixes with effort or owner",
+        "Says how success will be measured and that real visitor data takes about four weeks",
+        "Does not promise a ranking or revenue number",
+        "Says what was not checked or where the numbers come from"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "write a page speed report for my client",
+      "explain this pagespeed score to my boss",
+      "make an executive summary of the performance audit",
+      "before and after speed comparison report",
+      "compare our core web vitals with three competitors in a report"
+    ],
+    "should_not_trigger": [
+      "audit the speed of my site",
+      "write a monthly seo report",
+      "why are lab and field data different"
+    ]
+  }
+}

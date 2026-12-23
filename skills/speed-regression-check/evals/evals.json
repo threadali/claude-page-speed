@@ -1,0 +1,32 @@
+{
+  "skill_name": "speed-regression-check",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our LCP in Search Console went from good to needs improvement over the last month. Nothing changed in the code as far as I know. How do I find out what happened?",
+      "expected_output": "A method that dates the change from weekly field data, lists non code changes such as tags, content, plugins and hosting, narrows by metric and proves the cause with a before and after test.",
+      "assertions": [
+        "Explains that the 28 day window makes a sudden change look like a gradual ramp, or dates the change from weekly data",
+        "Looks beyond code for changes, such as tag manager, content or hero image, plugins, hosting or CDN",
+        "Lists usual suspects for LCP such as a new or lazy loaded hero image, a blocking script or a slower server",
+        "Requires a before and after or blocking test to prove the cause",
+        "Suggests a guard such as a performance budget afterwards"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "my site suddenly got slower, find out why",
+      "pagespeed score dropped after the last deploy",
+      "core web vitals went from good to poor this month",
+      "speed got worse after we updated a plugin",
+      "which change made our lcp regress"
+    ],
+    "should_not_trigger": [
+      "set up a performance budget for the new project",
+      "my site has always been slow, audit it",
+      "traffic dropped after the redesign, check the redirects"
+    ]
+  }
+}

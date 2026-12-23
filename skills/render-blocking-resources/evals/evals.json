@@ -1,0 +1,32 @@
+{
+  "skill_name": "render-blocking-resources",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "PageSpeed says 'Eliminate render-blocking resources' and lists bootstrap.min.css (190 KB), fontawesome all.min.css from a CDN, jquery.js and main.js, all in the head. FCP is 3.4 s on mobile.",
+      "expected_output": "A plan to defer the scripts, remove or replace the icon font, cut unused CSS, self host, and inline critical CSS only if still needed, with checks for unstyled flashes.",
+      "assertions": [
+        "Adds defer (or async where independent) to the scripts in the head",
+        "Addresses the icon font stylesheet, such as removing it, replacing icons with SVG or self hosting",
+        "Reduces unused CSS from the large framework stylesheet",
+        "Describes critical CSS with non blocking loading of the rest as an option",
+        "Says to check for a flash of unstyled content or layout shift after the change"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "eliminate render blocking resources",
+      "generate critical css for my page",
+      "defer my scripts",
+      "remove unused css",
+      "first contentful paint is slow and the page stays white"
+    ],
+    "should_not_trigger": [
+      "my javascript bundle is too large",
+      "set cache headers for css files",
+      "refactor my css to use bem naming"
+    ]
+  }
+}

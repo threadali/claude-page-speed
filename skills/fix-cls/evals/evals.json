@@ -1,0 +1,32 @@
+{
+  "skill_name": "fix-cls",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our blog posts have a CLS of 0.28 on mobile. There is an ad slot under the title, images in the content, and a newsletter banner that slides in at the top after two seconds.",
+      "expected_output": "A plan to record each shift, then reserve space for the ad slot, add dimensions to images and overlay or reserve the banner, with checks at both widths and field verification.",
+      "assertions": [
+        "Says to record the shifts and identify the elements that moved",
+        "Reserves space for the ad slot with a minimum height or aspect ratio",
+        "Adds width and height (or aspect ratio) to content images",
+        "Changes the banner so it overlays or has reserved space rather than pushing content down",
+        "Notes that real visitor CLS covers the whole visit and takes about four weeks to confirm"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "fix my cls",
+      "cumulative layout shift is too high",
+      "content jumps around while the page loads",
+      "the button moves right before I tap it",
+      "pagespeed shows layout shift culprits"
+    ],
+    "should_not_trigger": [
+      "my lcp image is slow",
+      "the animation is choppy on phones",
+      "text is invisible until the font loads"
+    ]
+  }
+}

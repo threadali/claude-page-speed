@@ -1,0 +1,32 @@
+{
+  "skill_name": "javascript-bundle-size",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our Vite React app ships a 1.4 MB main bundle (410 KB gzipped). It includes moment, lodash, a charting library used on one admin page, and a rich text editor used in one dialog. How do we cut it?",
+      "expected_output": "A plan to measure with a bundle map, lazy load the chart and editor, replace or trim moment and lodash, split by route and verify compressed sizes and behaviour.",
+      "assertions": [
+        "Says to measure what is in the bundle with a bundle analyzer or coverage",
+        "Loads the charting library and the editor on demand with dynamic import",
+        "Replaces or trims moment and lodash, such as single function imports or built in date formatting",
+        "Splits by route",
+        "Says to verify with the build, tests or by using the features, and to compare compressed sizes"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "reduce my javascript bundle size",
+      "pagespeed says reduce unused javascript",
+      "add code splitting to my app",
+      "analyze my webpack bundle",
+      "vite warns that some chunks are larger than 500 kb"
+    ],
+    "should_not_trigger": [
+      "google tag manager is slowing my site",
+      "my react component re-renders too often",
+      "fix this javascript error in the console"
+    ]
+  }
+}

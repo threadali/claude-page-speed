@@ -1,0 +1,32 @@
+{
+  "skill_name": "instant-navigation",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our content site is fast on first load, but clicking from article to article still takes a second, and Lighthouse says 'Page prevented back/forward cache restoration' because of an unload listener.",
+      "expected_output": "A plan to restore the back and forward cache by replacing unload with pagehide, then add speculation rules with exclusions and analytics checks.",
+      "assertions": [
+        "Fixes the back and forward cache blocker by replacing the unload listener with pagehide (or removing the script that adds it)",
+        "Adds speculation rules to prefetch or prerender likely links",
+        "Excludes links with side effects such as logout or cart from speculation",
+        "Mentions checking that analytics counts prerendered pages only once or on activation",
+        "Notes that speculation rules work in Chromium browsers and are ignored elsewhere"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "add speculation rules to prerender links",
+      "fix bfcache on my site",
+      "make page navigation instant",
+      "prefetch the next page on hover",
+      "page prevented back forward cache restoration"
+    ],
+    "should_not_trigger": [
+      "set cache-control for my images",
+      "my single page app router is broken",
+      "first page load is slow"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "fast-lane-performance",
+  "owner": {
+    "name": "Ali Sheikh",
+    "url": "https://rankarrow.com"
+  },
+  "metadata": {
+    "description": "Claude web performance skills and agents by Rank Arrow"
+  },
+  "plugins": [
+    {
+      "name": "fast-lane-performance",
+      "source": "./",
+      "description": "Claude web performance skills and agents that find why a site is slow and fix it. 24 skills and 6 agents for page speed audits, Core Web Vitals (LCP, INP, CLS), Lighthouse and PageSpeed Insights reports, image optimization, web fonts, caching, CDN, JavaScript bundle size, third party scripts, WordPress, Shopify and Next.js speed, and performance budgets. Install once and ask Claude Code in plain words.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Ali Sheikh",
+        "url": "https://rankarrow.com"
+      },
+      "homepage": "https://github.com/threadali/fast-lane-performance-claude-skills",
+      "license": "MIT",
+      "category": "development",
+      "keywords": [
+        "web performance",
+        "core web vitals",
+        "page speed",
+        "claude skills",
+        "claude code",
+        "agent skills",
+        "subagents",
+        "lighthouse",
+        "pagespeed insights",
+        "lcp",
+        "inp",
+        "cls",
+        "ttfb",
+        "image optimization",
+        "web fonts",
+        "caching",
+        "cdn",
+        "bundle size",
+        "third party scripts",
+        "wordpress speed",
+        "shopify speed",
+        "nextjs performance",
+        "performance budget",
+        "real user monitoring"
+      ]
+    }
+  ]
+}

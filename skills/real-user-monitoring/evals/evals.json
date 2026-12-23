@@ -1,0 +1,32 @@
+{
+  "skill_name": "real-user-monitoring",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We have a small B2B site, about 2,000 visits a month, and PageSpeed Insights says there is not enough real-world data. How can I find out what our actual visitors experience and which element is slow?",
+      "expected_output": "A setup using the web-vitals library with attribution, sending metrics to GA4 or an endpoint, reporting the 75th percentile per template, with privacy and consent notes.",
+      "assertions": [
+        "Recommends measuring with the web-vitals JavaScript library or an equivalent real user monitoring snippet",
+        "Uses attribution so the slow element or interaction is recorded",
+        "Sends the data to GA4 or to an own endpoint",
+        "Says to report the 75th percentile, not the average",
+        "Mentions privacy or consent, such as not sending text content or following the site's consent setting"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "set up real user monitoring for core web vitals",
+      "track web vitals in ga4",
+      "which element is causing my poor LCP for real users",
+      "add the web-vitals library to my site",
+      "measure page speed for real visitors, we have no crux data"
+    ],
+    "should_not_trigger": [
+      "explain this lighthouse report",
+      "write a page speed report for my client",
+      "set up google analytics conversion tracking"
+    ]
+  }
+}

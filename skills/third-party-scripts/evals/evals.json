@@ -1,0 +1,33 @@
+{
+  "skill_name": "third-party-scripts",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Lighthouse says third-party code blocked the main thread for 1,900 ms. We have Google Tag Manager with 31 tags, Hotjar, Intercom, a Facebook pixel, two A/B testing tools and a reviews widget. Marketing says they need everything.",
+      "expected_output": "An inventory with owner and purpose per script, a price for the heaviest by blocking test, keep or delay or remove decisions needing the owner's yes, loading tiers and proof tracking still works.",
+      "assertions": [
+        "Builds an inventory of the scripts with an owner or business purpose for each",
+        "Measures the cost of individual scripts, for example by blocking one and retesting",
+        "Flags duplicates such as two A/B testing tools",
+        "Loads chat and the reviews widget on interaction or later, and analytics after the page is usable",
+        "Requires approval from the owner before removing tags, or says to pause before removing",
+        "Says to verify that conversions or events still record after the change"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "audit my third party scripts",
+      "google tag manager is slowing down my site",
+      "reduce the impact of third party code",
+      "delay the chat widget until the user scrolls",
+      "which marketing tags can I remove to speed up the site"
+    ],
+    "should_not_trigger": [
+      "set up a new ga4 conversion event",
+      "my own bundle is too big",
+      "lazy load my youtube embed"
+    ]
+  }
+}

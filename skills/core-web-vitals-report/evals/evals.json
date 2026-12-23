@@ -1,0 +1,33 @@
+{
+  "skill_name": "core-web-vitals-report",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Search Console says 340 URLs are 'poor' on mobile for Core Web Vitals. PageSpeed Insights shows LCP 3.4 s, INP 150 ms, CLS 0.03 for our product pages at the 75th percentile. Do we pass? What should we do?",
+      "expected_output": "A clear failed verdict because LCP is over 2.5 s, with INP and CLS rated good, grouped by template, pointing at the LCP skill and explaining the 28 day window.",
+      "assertions": [
+        "States that the page fails Core Web Vitals because LCP is above 2.5 s",
+        "Rates INP 150 ms and CLS 0.03 as good",
+        "Explains the 75th percentile or the 28 day rolling window, so a fix takes about four weeks to show fully",
+        "Says to group the poor URLs by template and fix the template",
+        "Points to fixing LCP as the next step",
+        "Does not promise a ranking improvement"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "does my site pass core web vitals",
+      "check LCP INP and CLS for example.com",
+      "search console shows poor urls in the core web vitals report",
+      "read the crux data for our domain",
+      "why are my lab and field numbers different"
+    ],
+    "should_not_trigger": [
+      "make my hero image load faster",
+      "set up a performance budget in CI",
+      "what is a good bounce rate"
+    ]
+  }
+}

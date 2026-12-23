@@ -1,0 +1,33 @@
+{
+  "skill_name": "wordpress-speed",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "My WooCommerce site on shared hosting scores 28 on mobile. It has 47 plugins including Elementor, two caching plugins (W3 Total Cache and WP Fastest Cache) and Autoptimize. TTFB is 1.9 s. Where do I start?",
+      "expected_output": "An ordered plan that starts with a baseline and the server, settles on one page cache and one optimizer, audits plugins, then images, database and third parties, on staging with backups.",
+      "assertions": [
+        "Says to keep only one page cache plugin and removes the overlap between the caching and optimization plugins",
+        "Addresses the slow TTFB with hosting, PHP version, page cache or object cache",
+        "Excludes cart, checkout and account pages from page caching",
+        "Audits the 47 plugins for what they load or how slow they are, rather than just saying to delete plugins",
+        "Recommends working on staging or taking a backup first",
+        "Works in a stated order and measures between changes"
+      ],
+      "files": []
+    }
+  ],
+  "triggers": {
+    "should_trigger": [
+      "speed up my wordpress site",
+      "my woocommerce store is slow",
+      "which plugin is slowing down wordpress",
+      "configure wp rocket for core web vitals",
+      "wordpress admin is slow"
+    ],
+    "should_not_trigger": [
+      "speed up my shopify store",
+      "write a wordpress plugin for a contact form",
+      "my wordpress site was hacked"
+    ]
+  }
+}
