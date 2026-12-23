@@ -67,7 +67,7 @@ addEventListener('pageshow', (event) => {
 | `eager` | With little or no signal |
 | `immediate` | As soon as the rule is read |
 
-Start with prefetch at `conservative`, measure, then try prerender at `moderate`. Browsers that do not know the rules ignore them, so nothing breaks. For those browsers one `<link rel="prefetch" href="/next-page">` for the single most likely next page is a safe extra.
+The last pattern in the exclusion list leaves out every address that carries a query string. Start with prefetch at `conservative`, measure, then try prerender at `moderate`. Browsers that do not know the rules ignore them, so nothing breaks. For those browsers one `<link rel="prefetch" href="/next-page">` for the single most likely next page is a safe extra.
 
 ## What must never be speculated
 - Any link that changes something on a plain visit. Log out, add to cart, delete, vote, switch language with a cookie.

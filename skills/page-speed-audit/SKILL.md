@@ -33,7 +33,7 @@ python scripts/page_check.py https://example.com/ --json
 ```
 It reads one page and the headers of the files it loads and prints PASS, WARN or FAIL for the server response, redirects, compression, HTML size, element count, blocking scripts and stylesheets, image sizes and priority, lazy loading, fonts, embeds, third party hosts, cache lifetimes and total weight. Standard library only. It sends plain GET and HEAD requests and changes nothing. A local file skips the checks that need a server.
 
-Real output for a demo page that carries the usual mistakes.
+Real output for a demo page that carries the usual mistakes, shortened to six of its lines and the count.
 
 ```
 FAIL  Render blocking  7 script(s) in the head block rendering. Add defer or move them. First: https://code.jquery.com/jquery-3.7.1.min.js

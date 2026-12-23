@@ -26,7 +26,7 @@ Run three or five times and keep the middle run. One run can be off by five poin
 python scripts/lighthouse_summary.py report.json
 python scripts/lighthouse_summary.py report.json --top 12 --json
 ```
-It reads a Lighthouse JSON report or a saved PageSpeed Insights API answer. It reads the metric weights from the report itself, so it stays right when Lighthouse changes them. Real output for a public sample report of a slow test page.
+It reads a Lighthouse JSON report or a saved PageSpeed Insights API answer. It reads the metric weights from the report itself, so it stays right when Lighthouse changes them. Real output for a public sample report of a slow test page, shortened to the first five fixes.
 
 ```
 Lighthouse 13.9.1, mobile run

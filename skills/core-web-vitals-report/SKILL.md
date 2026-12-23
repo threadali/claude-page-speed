@@ -68,6 +68,7 @@ Data: numbers given by hand
 What to do first
   1. The server takes 45% of the LCP time. Start with server-response-time, because no front end fix can win that back.
   2. LCP is 24% over the good line. Use the fix-lcp skill.
+TTFB and FCP are not Core Web Vitals. They explain a slow LCP.
 ```
 
 ## Why lab and real numbers disagree

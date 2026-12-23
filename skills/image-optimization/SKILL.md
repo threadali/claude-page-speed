@@ -35,6 +35,7 @@ OK         2.9  800x450      0.01  WebP  fixed-page/hero-800.webp
 OK         1.2  400x300      0.01  WebP  fixed-page/beans-400.webp
 
 5 images, 602 KB in total, 586 KB of it in JPEG, PNG, GIF or BMP. 2 need work.
+B/px is bytes per pixel. It is a rough guide, so check the result by eye after any change.
 ```
 The demo images are computer made, so they shrink more than a real photo will. Expect a real photo to lose a third to a half of its weight.
 
