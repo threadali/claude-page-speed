@@ -1,6 +1,6 @@
 ---
 name: lighthouse-report
-description: Lighthouse and PageSpeed Insights report reader that turns the audit list into a short fix plan ranked by the score points and seconds each fix wins back. Includes a script that reads the JSON report, and explains how the performance score is weighted and why it changes between runs. Use when asked to explain a Lighthouse report, improve a Lighthouse or PageSpeed Insights score, why the score is low or keeps changing, what an audit such as reduce unused JavaScript means, or how to run Lighthouse from the command line.
+description: Lighthouse and PageSpeed Insights report reader that explains what each audit means and turns the report into a short fix plan ranked by the score points and seconds each fix wins back. Includes a script that reads the JSON report, and explains how the performance score is weighted and why it changes between runs. Use when asked to explain a Lighthouse report or one of its audits, such as what reduce unused JavaScript means, to improve a Lighthouse or PageSpeed Insights score, why the score is low or keeps changing, or how to run Lighthouse from the command line.
 metadata:
   version: 1.0.0
 ---

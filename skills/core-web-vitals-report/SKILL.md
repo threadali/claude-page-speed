@@ -1,6 +1,6 @@
 ---
 name: core-web-vitals-report
-description: Core Web Vitals check that says whether a site passes LCP, INP and CLS with real visitor data, on phones and desktops, and which pages fail. Reads the Chrome UX Report (CrUX), PageSpeed Insights field data and the Search Console Core Web Vitals report at the 75th percentile, and includes a script that rates the numbers and says what to fix first. Use when asked whether a site passes Core Web Vitals, to check LCP, INP or CLS, to read CrUX or field data, why Search Console shows poor or needs improvement URLs, or why lab and field numbers disagree.
+description: Core Web Vitals check that says whether a site passes LCP, INP and CLS with real visitor (field) data, which pages fail and why lab and field numbers disagree. Reads the Chrome UX Report (CrUX), PageSpeed Insights field data and the Search Console Core Web Vitals report at the 75th percentile, on phones and desktops, and includes a script that rates the numbers and says what to fix first. Use when asked whether a site passes Core Web Vitals, to check LCP, INP or CLS, to read CrUX or field data, why Search Console shows poor or needs improvement URLs, or why a lab score and real visitor data differ.
 metadata:
   version: 1.0.0
 ---
