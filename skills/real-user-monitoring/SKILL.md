@@ -47,7 +47,7 @@ onLCP(send); onINP(send); onCLS(send); onFCP(send); onTTFB(send);
 ```
 Install it with `npm install web-vitals`. Load it with `defer` or after the page is interactive. It weighs a few KB and must never slow the page it measures.
 
-For Google Analytics 4, replace the body of `send` with one event per metric.
+For Google Analytics 4, keep the `a` and `cause` statements in `send`. Replace only the `body` statement and the `sendBeacon` line with one event per metric.
 ```js
 gtag('event', metric.name, {
   value: metric.delta, metric_id: metric.id, metric_value: metric.value,
