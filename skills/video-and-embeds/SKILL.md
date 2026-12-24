@@ -9,7 +9,7 @@ metadata:
 
 One video embed can pull in more script than the rest of the page, before anyone presses play. This skill keeps the video and the map, and makes the visitor pay for them only when they want them.
 
-**Source.** Built from the embed patterns the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) uses on client sites, where a video on the home page is often the single heaviest thing on it.
+**Source.** Built from the embed patterns Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) uses on client sites, where a video on the home page is often the single heaviest thing on it.
 
 ## Before you start (restate in four lines)
 1. Every embed on the page and where it sits. First screen or below.

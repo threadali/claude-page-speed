@@ -9,7 +9,7 @@ metadata:
 
 Scripts from other companies are added one at a time, each for a good reason, and never removed. Together they are often the slowest thing on the page. This skill prices each one and gives the owner a keep, delay or remove decision.
 
-**Source.** Built from the tag audits the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) runs for clients. As a marketing agency we add these tags ourselves, so we know which ones earn their place.
+**Source.** Built from the tag audits Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) runs for clients. As a marketing agency we add these tags ourselves, so we know which ones earn their place.
 
 ## Before you start (restate in four lines)
 1. The pages to check and the tag manager in use, if any.

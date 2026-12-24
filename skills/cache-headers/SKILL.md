@@ -9,7 +9,7 @@ metadata:
 
 The fastest request is the one that is never made. With the right headers a returning visitor downloads the page and nothing else. With the wrong ones they download everything again, or worse, keep an old file for a year.
 
-**Source.** Built from the caching rules the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) sets on the sites we build. Hashed file names, a long cache for those files, and pages that always check for a fresh copy.
+**Source.** Built from the caching rules Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) sets on the sites we build. Hashed file names, a long cache for those files, and pages that always check for a fresh copy.
 
 ## Before you start (restate in four lines)
 1. Where headers are set. The web server, the CDN, the framework or the host panel.

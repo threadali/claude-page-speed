@@ -9,7 +9,7 @@ metadata:
 
 A slow WordPress site is usually slow for three reasons at once. No page cache, too much loaded on every page, and images nobody resized. This skill works through the causes in the order that pays most and stops when the site passes.
 
-**Source.** Built from the WordPress speed work the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) does for clients. Most of the sites we look after run on WordPress.
+**Source.** Built from the WordPress speed work Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) does for clients. Most of the sites we look after run on WordPress.
 
 ## Before you start (restate in four lines)
 1. The host and plan, the PHP version and whether there is a staging copy.

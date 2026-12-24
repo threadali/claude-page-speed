@@ -9,7 +9,7 @@ metadata:
 
 Motion feels smooth when every frame is ready in time. At 60 frames per second that is under 17 ms per frame, and the browser needs part of it. This skill finds what makes frames late and moves the work where it is cheap.
 
-**Source.** Built from the motion rules the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) follows in the interfaces we build. Animate what the browser can move without redrawing the page.
+**Source.** Built from the motion rules Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) follows in the interfaces we build. Animate what the browser can move without redrawing the page.
 
 ## Before you start (restate in four lines)
 1. What stutters. A named animation, scrolling, a drag.

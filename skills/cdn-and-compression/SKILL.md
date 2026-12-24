@@ -9,7 +9,7 @@ metadata:
 
 A visitor far from the server waits for every round trip. A CDN answers from a city near them, and compression makes each answer smaller. Both are settings, not rebuilds, which makes them the cheapest speed you can buy.
 
-**Source.** Built from the delivery rules the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) follows. Compress text at the edge, serve static files with hashed names from a CDN, and keep private files off it.
+**Source.** Built from the delivery rules Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) follows. Compress text at the edge, serve static files with hashed names from a CDN, and keep private files off it.
 
 ## Before you start (restate in four lines)
 1. Where the server is and where the visitors are.

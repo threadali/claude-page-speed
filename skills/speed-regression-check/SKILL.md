@@ -9,7 +9,7 @@ metadata:
 
 A site that was fast last month and is slow today did not rot. Something changed. This skill finds the change, proves it and puts a guard in place so it cannot come back unnoticed.
 
-**Source.** Built from the regressions the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) has traced on client sites. The cause is a marketing tag or an image more often than it is code.
+**Source.** Built from the regressions Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) has traced on client sites. The cause is a marketing tag or an image more often than it is code.
 
 ## Before you start (restate in four lines)
 1. What got worse. Which metric, on which device, on which pages.

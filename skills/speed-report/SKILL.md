@@ -9,7 +9,7 @@ metadata:
 
 The person who pays for speed work does not read waterfalls. They want to know whether the site is fast enough, what it costs them if it is not and what to do on Monday. This skill writes that page.
 
-**Source.** Built from the reports the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) sends to clients. Short, in plain language, conclusion first.
+**Source.** Built from the reports Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) sends to clients. Short, in plain language, conclusion first.
 
 ## Before you start (restate in four lines)
 1. Who reads it and what they decide. Budget, priority, a developer's week.

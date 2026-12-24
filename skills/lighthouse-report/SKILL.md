@@ -9,7 +9,7 @@ metadata:
 
 Lighthouse lists dozens of audits and gives no order. This skill reads the report, shows where the score is lost and returns the few fixes that win most of it back.
 
-**Source.** Built from the way the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) reads lab reports for clients. The score is a tool for finding causes. It is not the goal.
+**Source.** Built from the way Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) reads lab reports for clients. The score is a tool for finding causes. It is not the goal.
 
 ## Make a report
 - In Chrome, open DevTools, choose Lighthouse, pick Mobile and Performance, and run it in a private window with extensions off.

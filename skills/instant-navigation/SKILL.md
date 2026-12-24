@@ -9,7 +9,7 @@ metadata:
 
 Most speed work makes the first page faster. This skill makes the second page and the back button feel instant, which is where visitors spend most of their time on a site.
 
-**Source.** Built from the navigation setup the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) uses on content and shop sites, where the second page view decides whether a visitor stays.
+**Source.** Built from the navigation setup Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) uses on content and shop sites, where the second page view decides whether a visitor stays.
 
 ## Before you start (restate in four lines)
 1. The kind of site. Content, shop, app.

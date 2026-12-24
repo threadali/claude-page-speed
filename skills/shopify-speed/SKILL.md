@@ -9,7 +9,7 @@ metadata:
 
 On Shopify the servers, the CDN and the checkout are not yours to tune, and they are already fast. What is yours is the theme, the apps and the media. That is where a slow store is slow.
 
-**Source.** Built from the store speed work the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) does for shop owners, where the list of installed apps usually explains the speed report.
+**Source.** Built from the store speed work Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) does for shop owners, where the list of installed apps usually explains the speed report.
 
 ## Before you start (restate in four lines)
 1. The theme and whether it has been customised.

@@ -9,7 +9,7 @@ metadata:
 
 Nothing can appear before the first byte arrives. When the server takes two seconds to answer, no image or script fix will make the page pass. This skill measures where the wait is and removes it.
 
-**Source.** Built from the server side rules the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) follows on every site and app we build. Measure before and after, and do not add a tool that solves no measured problem.
+**Source.** Built from the server side rules Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) follows on every site and app we build. Measure before and after, and do not add a tool that solves no measured problem.
 
 ## Before you start (restate in four lines)
 1. The pages that are slow and whether they differ per visitor.

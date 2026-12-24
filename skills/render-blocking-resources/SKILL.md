@@ -9,7 +9,7 @@ metadata:
 
 The browser paints nothing until every blocking stylesheet and script in the head has arrived and run. This skill finds them and clears the path to the first paint.
 
-**Source.** Built from the front end rules the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) follows on the sites we build. Nothing in the head that the first screen does not need.
+**Source.** Built from the front end rules Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) follows on the sites we build. Nothing in the head that the first screen does not need.
 
 ## Before you start (restate in four lines)
 1. The page and its First Contentful Paint today.

@@ -9,7 +9,7 @@ metadata:
 
 Every KB of script is downloaded, parsed and run before the page can respond. On a mid range phone that costs far more than it does on your laptop. This skill finds what is in the bundle and takes out what the first screen does not need.
 
-**Source.** Built from the build rules the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) follows. Split script by page, load heavy parts on demand, and remove a dependency only after the build and the tests prove it is unused.
+**Source.** Built from the build rules Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) follows. Split script by page, load heavy parts on demand, and remove a dependency only after the build and the tests prove it is unused.
 
 ## Before you start (restate in four lines)
 1. The bundler and the framework.

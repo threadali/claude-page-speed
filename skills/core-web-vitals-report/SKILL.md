@@ -9,7 +9,7 @@ metadata:
 
 Core Web Vitals are three numbers taken from real visits. This skill reads them from the right source, says pass or fail without hedging and points each failing number at the skill that fixes it.
 
-**Source.** Built from the way the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) reports Core Web Vitals to clients. Real visitors first, one verdict, no score worship.
+**Source.** Built from the way Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) reports Core Web Vitals to clients. Real visitors first, one verdict, no score worship.
 
 ## The pass lines
 | Metric | What the visitor feels | Good | Poor |

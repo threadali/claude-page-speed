@@ -9,7 +9,7 @@ metadata:
 
 A React app is slow in three places. It sends too much script, it waits on data it could have fetched earlier, and it redraws more than it needs to. This skill finds which of the three you have and fixes it with what the framework already gives you.
 
-**Source.** Built from the rules the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) follows on the Next.js apps we build. Render on the server by default, split script by page and never fetch in a chain what can be fetched side by side.
+**Source.** Built from the rules Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) follows on the Next.js apps we build. Render on the server by default, split script by page and never fetch in a chain what can be fetched side by side.
 
 ## Before you start (restate in four lines)
 1. The framework and version, and which router.

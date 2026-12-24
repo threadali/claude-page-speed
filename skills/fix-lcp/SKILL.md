@@ -9,7 +9,7 @@ metadata:
 
 LCP is the moment the largest thing on the first screen appears. It is usually the hero image or the headline. This skill finds that element, measures where its time goes and fixes the biggest part first.
 
-**Source.** Built from the LCP fixes the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) ships on client sites. Most slow LCPs we meet come from an image the browser found too late, not from an image that was too heavy.
+**Source.** Built from the LCP fixes Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) ships on client sites. Most slow LCPs we meet come from an image the browser found too late, not from an image that was too heavy.
 
 ## Before you start (restate in four lines)
 1. The page and the device. LCP elements differ between phone and desktop.

@@ -9,7 +9,7 @@ metadata:
 
 A slow page has one or two causes that matter and twenty that do not. This skill finds the ones that matter, proves them with numbers and puts the fixes in the order that pays most.
 
-**Source.** Built from the page speed work the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) does on client sites. We are an SEO agency, so we care about what real visitors and Google see, not about a perfect lab score.
+**Source.** Built from the page speed work Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) does on client sites. We are an SEO agency, so we care about what real visitors and Google see, not about a perfect lab score.
 
 ## Before you start (restate in four lines)
 1. The site and the pages that matter. Pick one page per template, such as home, category, product or article, and landing page.

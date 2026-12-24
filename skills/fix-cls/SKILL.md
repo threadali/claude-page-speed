@@ -9,7 +9,7 @@ metadata:
 
 A layout shift is anything that moves after the visitor has seen it. The button that slides away just before the tap. This skill records each shift, finds what pushed it and fixes the cause.
 
-**Source.** Built from the layout shift work the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) does on client sites. Many shifts happen after the page has loaded, where a lab test never looks.
+**Source.** Built from the layout shift work Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) does on client sites. Many shifts happen after the page has loaded, where a lab test never looks.
 
 ## Before you start (restate in four lines)
 1. The page, the device and the CLS today, with its source.

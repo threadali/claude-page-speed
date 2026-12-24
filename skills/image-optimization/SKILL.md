@@ -9,7 +9,7 @@ metadata:
 
 Images are most of the weight on most pages. The fix is rarely a clever tool. It is the right size, the right format and the right loading order, checked file by file.
 
-**Source.** Built from the image rules the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) applies to every site we build. Modern formats, correct sizes, space reserved, and the main image never lazy loaded.
+**Source.** Built from the image rules Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) applies to every site we build. Modern formats, correct sizes, space reserved, and the main image never lazy loaded.
 
 ## Before you start (restate in four lines)
 1. Where the images live. A folder in the repo, a CMS media library or an image CDN.

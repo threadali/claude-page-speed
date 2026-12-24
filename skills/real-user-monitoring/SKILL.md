@@ -9,7 +9,7 @@ metadata:
 
 Public data tells you a page is slow. Your own measurements tell you which element, which tap and which script. This skill sets that up in an afternoon.
 
-**Source.** Built from the monitoring the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) sets up when public data is too thin or too vague to act on.
+**Source.** Built from the monitoring Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) sets up when public data is too thin or too vague to act on.
 
 ## Before you start (restate in four lines)
 1. Where the data goes. Google Analytics 4, or an endpoint you own.

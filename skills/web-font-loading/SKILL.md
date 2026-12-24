@@ -9,7 +9,7 @@ metadata:
 
 A web font can delay the headline, shift the page when it arrives and cost more bytes than the stylesheet. This skill keeps the brand font and removes all three problems.
 
-**Source.** Built from the font setup the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) uses on the sites we build. Few files, hosted with the site, with a fallback that takes the same space.
+**Source.** Built from the font setup Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) uses on the sites we build. Few files, hosted with the site, with a fallback that takes the same space.
 
 ## Before you start (restate in four lines)
 1. Which fonts load today and from where. Read the Font filter in the browser network panel.

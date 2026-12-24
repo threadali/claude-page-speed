@@ -9,7 +9,7 @@ metadata:
 
 Sites do not get slow in one release. They get slow 20 KB at a time, and nobody notices until the report turns red. A budget is a line that a build cannot cross without someone deciding it should.
 
-**Source.** Built from the rule the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) works by. LCP under 2.5 s, INP under 200 ms and CLS under 0.1 on phones, checked in the pipeline, not in a yearly audit.
+**Source.** Built from the rule Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) works by. LCP under 2.5 s, INP under 200 ms and CLS under 0.1 on phones, checked in the pipeline, not in a yearly audit.
 
 ## Before you start (restate in four lines)
 1. Where the site is built and deployed.

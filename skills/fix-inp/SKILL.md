@@ -9,7 +9,7 @@ metadata:
 
 INP measures how long the page takes to show something after a tap, a click or a key press. It reports close to the slowest interaction of the whole visit. This skill finds that interaction and removes what holds it up.
 
-**Source.** Built from the INP work the Rank Arrow team ([rankarrow.com](https://rankarrow.com)) does on client sites, where marketing tags and oversized menus cause more slow taps than application code does.
+**Source.** Built from the INP work Ali Sheikh's team ([rankarrow.com](https://rankarrow.com)) does on client sites, where marketing tags and oversized menus cause more slow taps than application code does.
 
 ## Before you start (restate in four lines)
 1. The page, the device and the INP today, with its source.
